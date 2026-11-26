@@ -1,0 +1,449 @@
+@charset "UTF-8";
+
+/* ================================
+   PALETA VINTAGE NATALINA
+================================ */
+:root {
+    --verde: #7FA998;
+    --creme: #F1F1B0;
+    --laranja: #DF8543;
+    --vermelho: #9D2503;
+    --marrom: #4A3025;
+    --branco: #FFFBE8;
+}
+
+/* ================================
+   CONFIGURAÇÕES GERAIS
+================================ */
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+html,
+body {
+    min-height: 100%;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 1.05em;
+    color: var(--marrom);
+    background-color: var(--creme);
+    text-align: justify;
+    display: flex;
+    flex-direction: column;
+}
+
+/* ================================
+   CABEÇALHOS
+================================ */
+h1,
+h2,
+h3,
+h4,
+h5 {
+    color: var(--vermelho);
+    font-weight: 700;
+}
+
+h1 {
+    margin-top: 25px;
+    margin-bottom: 20px;
+    font-size: 2.2em;
+    text-align: center;
+}
+
+h1#titulo {
+    padding-top: 15px;
+}
+
+h2 {
+    margin-top: 30px;
+    margin-bottom: 15px;
+}
+
+/* ================================
+   TEXTOS
+================================ */
+p {
+    text-indent: 30px;
+    line-height: 1.7;
+}
+
+p#intro {
+    padding-top: 7px;
+}
+
+strong {
+    color: var(--vermelho);
+}
+
+/* ================================
+   CONTEÚDO PRINCIPAL
+================================ */
+.container {
+    max-width: 1100px;
+}
+
+/* ================================
+   NAVBAR
+================================ */
+header {
+    background-color: var(--verde);
+    border-bottom: 5px solid var(--vermelho);
+    box-shadow: 0 4px 0 rgba(74, 48, 37, 0.18);
+}
+
+header .container {
+    padding: 0;
+}
+
+header .navbar {
+    background-color: var(--verde) !important;
+    border-radius: 0;
+    padding: 8px 15px;
+}
+
+.navbar-brand img {
+    width: 65px;
+    height: auto;
+    object-fit: contain;
+}
+
+.navbar-nav .nav-link {
+    color: var(--marrom) !important;
+    font-weight: bold;
+    padding: 10px 14px !important;
+    border-radius: 8px;
+    transition: 0.2s;
+}
+
+.navbar-nav .nav-link:hover,
+.navbar-nav .nav-link.active {
+    background-color: var(--creme);
+    color: var(--vermelho) !important;
+}
+
+.navbar-toggler {
+    border: 2px solid var(--marrom);
+}
+
+.navbar-toggler:focus {
+    box-shadow: none;
+}
+
+/* ================================
+   DROPDOWN
+================================ */
+.dropdown-menu {
+    background-color: var(--branco);
+    border: 2px solid var(--vermelho);
+    border-radius: 10px;
+    box-shadow: 4px 4px 0 rgba(74, 48, 37, 0.18);
+    padding: 8px;
+}
+
+.dropdown-item {
+    color: var(--marrom);
+    font-weight: 600;
+    border-radius: 6px;
+    padding: 8px 12px;
+}
+
+.dropdown-item:hover {
+    background-color: var(--creme);
+    color: var(--vermelho);
+}
+
+.dropdown-divider {
+    border-color: var(--laranja);
+}
+
+/* ================================
+   FORMULÁRIOS
+================================ */
+form {
+    margin-bottom: 30px;
+}
+
+.form-label {
+    color: var(--vermelho);
+    font-weight: bold;
+}
+
+.form-control {
+    background-color: var(--branco);
+    color: var(--marrom);
+    border: 2px solid var(--verde);
+    border-radius: 8px;
+    padding: 10px 12px;
+}
+
+.form-control:focus {
+    background-color: #fffef4;
+    border-color: var(--laranja);
+    box-shadow: 0 0 0 3px rgba(223, 133, 67, 0.20);
+}
+
+textarea.form-control {
+    min-height: 120px;
+}
+
+/* ================================
+   BOTÕES
+================================ */
+.btn {
+    border-radius: 8px;
+    font-weight: bold;
+    border-width: 2px;
+    padding: 8px 16px;
+    transition: 0.2s;
+}
+
+.btn:hover {
+    transform: translateY(-1px);
+}
+
+/* Botão principal */
+.btn-primary {
+    background-color: var(--vermelho) !important;
+    border-color: var(--vermelho) !important;
+    color: var(--branco) !important;
+}
+
+.btn-primary:hover {
+    background-color: var(--laranja) !important;
+    border-color: var(--laranja) !important;
+}
+
+/* Botão secundário */
+.btn-secondary {
+    background-color: var(--verde) !important;
+    border-color: var(--verde) !important;
+    color: var(--marrom) !important;
+}
+
+.btn-secondary:hover {
+    background-color: var(--creme) !important;
+    border-color: var(--vermelho) !important;
+}
+
+/* Botão de exclusão */
+.btn-danger {
+    background-color: var(--vermelho) !important;
+    border-color: var(--vermelho) !important;
+    color: var(--branco) !important;
+}
+
+.btn-danger:hover {
+    background-color: #7d1d04 !important;
+    border-color: #7d1d04 !important;
+}
+
+/* ================================
+   TABELAS
+================================ */
+.table {
+    background-color: var(--branco);
+    color: var(--marrom);
+    border: 2px solid var(--verde);
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 4px 4px 0 rgba(74, 48, 37, 0.15);
+}
+
+.table thead th {
+    background-color: var(--verde) !important;
+    color: var(--marrom) !important;
+    border-color: var(--marrom);
+    font-weight: bold;
+    padding: 12px;
+}
+
+.table tbody td {
+    background-color: var(--branco);
+    border-color: rgba(127, 169, 152, 0.55);
+    padding: 12px;
+    vertical-align: middle;
+}
+
+.table tbody tr:hover td {
+    background-color: var(--creme);
+}
+
+/* Remove o visual escuro da tabela do Bootstrap */
+.table-dark {
+    --bs-table-bg: var(--branco) !important;
+    --bs-table-color: var(--marrom) !important;
+    --bs-table-border-color: var(--verde) !important;
+}
+
+.table-striped > tbody > tr:nth-of-type(odd) > * {
+    background-color: #FFF7D8;
+}
+
+/* ================================
+   ALERTAS
+================================ */
+.alert {
+    border-radius: 10px;
+    border: 2px solid;
+    font-weight: 600;
+    box-shadow: 3px 3px 0 rgba(74, 48, 37, 0.12);
+}
+
+.alert-success {
+    background-color: var(--verde);
+    border-color: var(--verde);
+    color: var(--marrom);
+}
+
+.alert-info {
+    background-color: var(--branco);
+    border-color: var(--verde);
+    color: var(--marrom);
+}
+
+.alert-danger {
+    background-color: #F4C4B4;
+    border-color: var(--vermelho);
+    color: var(--vermelho);
+}
+
+/* ================================
+   MODAIS
+================================ */
+.modal-content {
+    background-color: var(--branco);
+    color: var(--marrom);
+    border: 3px solid var(--vermelho);
+    border-radius: 12px;
+    box-shadow: 6px 6px 0 rgba(74, 48, 37, 0.2);
+}
+
+.modal-header {
+    background-color: var(--verde);
+    border-bottom: 2px solid var(--vermelho);
+}
+
+.modal-title {
+    color: var(--vermelho);
+    font-weight: bold;
+}
+
+.modal-body {
+    padding: 22px;
+}
+
+.modal-footer {
+    background-color: #FFF7D8;
+    border-top: 2px solid var(--verde);
+}
+
+/* ================================
+   CARDS
+================================ */
+.card {
+    background-color: var(--branco);
+    border: 2px solid var(--verde);
+    border-radius: 12px;
+    box-shadow: 5px 5px 0 rgba(74, 48, 37, 0.14);
+}
+
+.card-header {
+    background-color: var(--verde);
+    color: var(--vermelho);
+    font-weight: bold;
+    border-bottom: 2px solid var(--vermelho);
+}
+
+.card-body {
+    padding: 20px;
+}
+
+/* ================================
+   LINKS
+================================ */
+a {
+    color: var(--vermelho);
+    font-weight: 600;
+}
+
+a:hover {
+    color: var(--laranja);
+}
+
+/* ================================
+   RODAPÉ
+================================ */
+footer {
+    background-color: var(--verde);
+    color: var(--marrom);
+    font-weight: bold;
+    text-align: center;
+    font-size: 0.75em;
+    padding: 20px;
+    line-height: 1.8em;
+    margin-top: auto;
+    border-top: 5px solid var(--vermelho);
+}
+
+footer .container {
+    max-width: 1000px;
+}
+
+/* ================================
+   DETALHES NATALINOS
+================================ */
+header::after {
+    content: "✦  ✧  ✦  ✧  ✦";
+    display: block;
+    text-align: center;
+    color: var(--creme);
+    font-size: 12px;
+    letter-spacing: 5px;
+    padding-bottom: 3px;
+}
+
+h1::before {
+    content: "❦ ";
+    color: var(--vermelho);
+}
+
+h1::after {
+    content: " ❦";
+    color: var(--vermelho);
+}
+
+/* ================================
+   RESPONSIVIDADE
+================================ */
+@media (max-width: 768px) {
+
+    body {
+        font-size: 1em;
+    }
+
+    h1 {
+        font-size: 1.8em;
+    }
+
+    .navbar-brand img {
+        width: 55px;
+    }
+
+    .table {
+        font-size: 0.9em;
+    }
+
+    .table td,
+    .table th {
+        padding: 8px;
+    }
+
+    footer {
+        font-size: 0.7em;
+    }
+}
