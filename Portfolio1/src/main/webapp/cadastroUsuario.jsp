@@ -1,83 +1,93 @@
-<!-- 
+<%@ page contentType="text/html; charset=UTF-8" pageEncoding="UTF-8"%>
 
-<jsp:include page="header.jsp" />
-<div class="container">
-    <h1>Criar usuário</h1>
-    <% if (request.getAttribute("erro") != null) { %>
-        <div class="alert alert-danger"><%= request.getAttribute("erro") %></div>
-    <% } %>
-    <form action="cadastroUsuario" method="post">
-        <div class="mb-3">
-            <label class="form-label" for="nome">Nome</label>
-            <input class="form-control" type="text" id="nome" name="nome" required>
-        </div>
-        <div class="mb-3">
-            <label class="form-label" for="email">E-mail</label>
-            <input class="form-control" type="email" id="email" name="email" required>
-        </div>
-        <div class="mb-3">
-            <label class="form-label" for="senha">Senha</label>
-            <input class="form-control" type="password" id="senha" name="senha" minlength="6" required>
-        </div>
-        <button class="btn btn-primary" type="submit">Cadastrar</button>
-        <a class="btn btn-secondary" href="login">Voltar</a>
-    </form>
-</div>
-<jsp:include page="footer.jsp" />
--->
-
-<%@page contentType="text/html" pageEncoding="UTF-8"%>
-<%@ taglib prefix="c" uri="jakarta.tags.core" %>
-
-<jsp:include page="header.jsp" />
+<jsp:include page="header.jsp"/>
 
 <div class="container">
-    <h1>Criar usuário</h1>
 
-    <c:if test="${not empty erro}">
-        <div class="alert alert-danger">
-            <c:out value="${erro}" />
+    <h1>Cadastro de Usuário</h1>
+
+    <div class="card">
+
+        <div class="card-body">
+
+            <h2>Criar uma conta</h2>
+
+            <p>
+                Preencha os dados abaixo para realizar seu cadastro.
+            </p>
+
+            <form action="cadastroUsuario" method="post">
+
+                <div class="mb-3">
+
+                    <label for="nome" class="form-label">
+                        Nome
+                    </label>
+
+                    <input
+                        type="text"
+                        class="form-control"
+                        id="nome"
+                        name="nome"
+                        placeholder="Digite seu nome"
+                        required>
+
+                </div>
+
+                <div class="mb-3">
+
+                    <label for="email" class="form-label">
+                        E-mail
+                    </label>
+
+                    <input
+                        type="email"
+                        class="form-control"
+                        id="email"
+                        name="email"
+                        placeholder="Digite seu e-mail"
+                        required>
+
+                </div>
+
+                <div class="mb-4">
+
+                    <label for="senha" class="form-label">
+                        Senha
+                    </label>
+
+                    <input
+                        type="password"
+                        class="form-control"
+                        id="senha"
+                        name="senha"
+                        placeholder="Digite sua senha"
+                        required>
+
+                </div>
+
+                <div class="d-flex gap-2">
+
+                    <button
+                        type="submit"
+                        class="btn btn-primary">
+                        Cadastrar
+                    </button>
+
+                    <a
+                        href="login"
+                        class="btn btn-secondary">
+                        Voltar para login
+                    </a>
+
+                </div>
+
+            </form>
+
         </div>
-    </c:if>
 
-    <form action="cadastroUsuario" method="post">
-        <div class="mb-3">
-            <label class="form-label" for="nome">Nome</label>
-            <input class="form-control"
-                   type="text"
-                   id="nome"
-                   name="nome"
-                   required>
-        </div>
+    </div>
 
-        <div class="mb-3">
-            <label class="form-label" for="email">E-mail</label>
-            <input class="form-control"
-                   type="email"
-                   id="email"
-                   name="email"
-                   required>
-        </div>
-
-        <div class="mb-3">
-            <label class="form-label" for="senha">Senha</label>
-            <input class="form-control"
-                   type="password"
-                   id="senha"
-                   name="senha"
-                   minlength="6"
-                   required>
-        </div>
-
-        <button class="btn btn-primary" type="submit">
-            Cadastrar
-        </button>
-
-        <a class="btn btn-secondary" href="login">
-            Voltar
-        </a>
-    </form>
 </div>
 
-<jsp:include page="footer.jsp" />
- 
+<jsp:include page="footer.jsp"/>
